@@ -1,0 +1,37 @@
+.btn2{
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+}
+#container{
+    border-inline: 2px solid;
+    width: 300px;
+    border-radius: 1rem;
+    background-color: black;
+
+}
+.displaytext{
+    text-align: center;
+    font-size: 7rem;
+    color: green;
+}
+.btn{
+    width: 100%;
+    background-color: green;
+    border: none;
+    color: #fff;
+    padding: .3rem 1rem;
+    cursor: pointer;
+    border-radius: 25px;
+}
+.btn:hover{
+    background-color: blue;
+}
+
+@media(min-width:300px) and (max-width:500px){
+    #container{
+        
+        margin: auto;
+    }
+
+}
